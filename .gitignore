@@ -1,0 +1,17 @@
+# Python Environment
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Environment Variables (Secrets)
+.env
+
+# Logs and Data
+cron.log
+bildirilmis_cveler.json
+
+# OS Specific
+.DS_Store
+Thumbs.db
