@@ -3,20 +3,16 @@
 # İzlenecek Teknolojiler (Anahtar Kelimeler)
 # Bu kelimeler güvenlik açığı açıklamalarında aranır.
 keywords:
-  - "react"
-  - "nextjs"
-  - "npm"
-  - "javascript"
-  - "node.js"
-  - "express"
+  - 'next'
+  - 'npm'
 
 # Tarama Ayarları
 scan_settings:
-  hours_to_look_back: 24  # Geriye dönük kaç saatlik veri taranacak
+  hours_to_look_back: 24 # Geriye dönük kaç saatlik veri taranacak
 
 # Bildirim Ayarları
 # Webhook URL'sini .env dosyasında SLACK_WEBHOOK_URL olarak da tanımlayabilirsiniz.
 # Buraya yazarsanız kod içinde görünür olur, .env daha güvenlidir.
 notifications:
   enabled: true
-  slack_channel: "#security-alerts" # (Opsiyonel, webhook ayarına göre değişebilir)
+  slack_channel: '#security-alerts' # (Opsiyonel, webhook ayarına göre değişebilir)

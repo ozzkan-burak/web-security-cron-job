@@ -14,7 +14,7 @@ from google.genai.errors import APIError
 def load_config():
     """Config dosyasını ve çevre değişkenlerini yükler."""
     config = {
-        "keywords": ["react", "nextjs", "npm", "javascript"], # Varsayılanlar
+        "keywords": ["nextjs", "npm"], # Varsayılanlar
         "scan_settings": {"hours_to_look_back": 24},
         "notifications": {"enabled": False}
     }
